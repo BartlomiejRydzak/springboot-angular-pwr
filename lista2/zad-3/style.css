@@ -1,0 +1,31 @@
+body {
+    background: #f5f6fa;
+}
+
+.layout {
+    display: flex;
+    gap: 30px;
+    padding: 20px;
+}
+
+.left {
+    width: 35%;
+}
+
+.right {
+    width: 55%;
+}
+
+ul {
+    padding: 0;
+    list-style: none;
+}
+
+li {
+    padding: 6px;
+    cursor: pointer;
+}
+
+li:hover {
+    background: #e9ecef;
+}

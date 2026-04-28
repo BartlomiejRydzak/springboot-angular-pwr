@@ -1,0 +1,82 @@
+openapi: 3.1.0
+info:
+  title: OpenAPI definition
+  version: v0
+servers:
+- description: Generated server url
+  url: http://localhost:8081
+paths:
+  /orderHistories/{id}:
+    put:
+      operationId: update
+      parameters:
+      - explode: true
+        in: query
+        name: deliveryStatus
+        required: true
+        schema:
+          type: string
+        style: form
+      - explode: false
+        in: path
+        name: id
+        required: true
+        schema:
+          format: int64
+          type: integer
+        style: simple
+      responses:
+        "200":
+          content:
+            '*/*':
+              schema:
+                $ref: '#/components/schemas/OrderHistory'
+          description: OK
+      tags:
+      - Write operations
+      x-accepts: '*/*'
+  /orderHistories:
+    post:
+      operationId: save
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/OrderHistory'
+        required: true
+      responses:
+        "200":
+          content:
+            '*/*':
+              schema:
+                $ref: '#/components/schemas/OrderHistory'
+          description: OK
+      tags:
+      - Write operations
+      x-content-type: application/json
+      x-accepts: '*/*'
+components:
+  schemas:
+    OrderHistory:
+      example:
+        courierName: courierName
+        totalPrice: 6.027456183070403
+        productNames: productNames
+        id: 0
+        customerName: customerName
+        deliveryStatus: deliveryStatus
+      properties:
+        id:
+          format: int64
+          type: integer
+        customerName:
+          type: string
+        courierName:
+          type: string
+        deliveryStatus:
+          type: string
+        productNames:
+          type: string
+        totalPrice:
+          type: number
+

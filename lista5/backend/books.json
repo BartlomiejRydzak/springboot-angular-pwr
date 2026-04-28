@@ -1,0 +1,111 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "title": "Ubik",
+      "author": "Stanisław Lem",
+      "description": "Lorem",
+      "year": 2022
+    },
+    {
+      "id": 2,
+      "title": "2001: A Space Odyssey",
+      "author": "Arthur C Clarke",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam eu enim augue. Vestibulum sed hendrerit nisl. Sed ullamcorper tempor neque. ",
+      "year": 1968
+    },
+    {
+      "id": 3,
+      "title": "Ubik",
+      "author": "Phillip K Dick",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam eu enim augue. Vestibulum sed hendrerit nisl. Sed ullamcorper tempor neque. ",
+      "year": 1965
+    },
+    {
+      "id": 4,
+      "title": "The Master's Voice",
+      "author": "Stanisław Lem",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam eu enim augue. Vestibulum sed hendrerit nisl. Sed ullamcorper tempor neque. ",
+      "year": 1968
+    }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "forBook": 1,
+      "title": "Very good",
+      "description": "Indeed ...",
+      "rate": 5
+    },
+    {
+      "id": 2,
+      "forBook": 1,
+      "title": "Hmm",
+      "description": "Okay, I had a good time, but I expected something else.",
+      "rate": 3
+    },
+    {
+      "id": 3,
+      "forBook": 3,
+      "title": "Don't like it",
+      "description": "Anything is better than this.",
+      "rate": 1
+    },
+    {
+      "author": "o",
+      "title": "h",
+      "content": "i",
+      "forBook": 1,
+      "rating": 0,
+      "id": 4
+    },
+    {
+      "author": "aa",
+      "title": "asdf",
+      "content": "wegasd",
+      "forBook": 1,
+      "rating": 0,
+      "id": 5
+    },
+    {
+      "author": "asdf",
+      "title": "asdf",
+      "content": "sadf",
+      "forBook": 1,
+      "rating": 0,
+      "id": 6
+    },
+    {
+      "author": "asdf",
+      "title": "asdf",
+      "content": "asdf",
+      "forBook": 1,
+      "rating": 0,
+      "id": 7
+    },
+    {
+      "author": "asdf",
+      "title": "asdf",
+      "content": "asdf",
+      "forBook": 1,
+      "rating": 0,
+      "id": 8
+    },
+    {
+      "author": "asd",
+      "title": "asd",
+      "description": "asd",
+      "forBook": 1,
+      "rate": 0,
+      "id": 9
+    },
+    {
+      "author": "erty",
+      "title": "rtey",
+      "description": "segr",
+      "forBook": 1,
+      "rate": 0,
+      "id": 10
+    }
+  ]
+}
